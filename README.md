@@ -28,14 +28,14 @@ the headset off.
 | 1 | Pro Micro (ATmega32U4), USB-C, 37 × 18 mm |
 | 10 | 7 mm momentary push buttons (M7 thread, 6 mm cap) |
 | 2 | KY-040 rotary encoder modules with 15 mm knobs |
-| 4 | M3 heat-set inserts + 4 M3 × 8 screws (lid) |
+| 8 | M3 heat-set inserts + 8 M3 × 8 screws (lid, and pivot bracket to case) |
 | 1 | M4 × 35 bolt, 2 washers, nyloc (pivot) |
 | | **Mount, one of:** |
 | 4 | M4 × 25 bolts + washers + nylocs, for the steel tube clamp |
 | 2 | M4 × 16 socket head bolts + M4 T-nuts (8 mm slot), for the extrusion mount |
 | | Hookup wire, USB-C cable |
 
-Printed parts: case, lid, and either the two clamp halves or the extrusion mount (PETG recommended).
+Printed parts: case, lid, pivot bracket, and either the two clamp halves or the extrusion mount (PETG recommended).
 Details in the [build guide](docs/build.md).
 
 ## Guides

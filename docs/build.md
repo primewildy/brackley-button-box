@@ -7,8 +7,8 @@
 | 1 | Pro Micro, ATmega32U4, USB-C | 37 × 18 mm board. A micro-USB board fits too, but its socket sits lower |
 | 10 | 7 mm momentary push buttons | 6 mm caps, M7 threaded body, nut and washer |
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
-| 4 | M3 heat-set inserts | Hole in the case is Ø4.2 × 7.5 mm; check your inserts' recommended hole |
-| 4 | M3 × 8 screws | Lid to case |
+| 8 | M3 heat-set inserts | 4 in the case corners (Ø4.2 × 7.5 mm holes), 4 in the pivot bracket (Ø4.2 × 6.5 mm). Check your inserts' recommended hole |
+| 8 | M3 × 8 screws | 4 for the lid, 4 through the case floor into the pivot bracket. Not longer than 8 mm, or they bottom out in the bracket |
 | 1 | M4 × 35 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip; M4 × 30 just reaches) |
 | — | Hookup wire, USB-C cable | |
 
@@ -29,13 +29,15 @@ All in [`cad/`](../cad). The STLs are exported in their assembled positions; use
 
 | File | Orientation | Notes |
 |---|---|---|
-| `button-box-case.stl` | Rim down, pivot ears up | No supports. Holds the Pro Micro cradle |
+| `button-box-case.stl` | Floor down, open top up | No supports. Holds the Pro Micro cradle |
+| `button-box-pivot-bracket.stl` | Flat top face (the one with the insert holes) down, ears up | No supports |
 | `button-box-lid.stl` | Flat, rings up | No supports |
 | `button-box-clamp-front.stl` | Standing on an end, tube axis vertical | Steel tube mount, half with the pivot tongue |
 | `button-box-clamp-back.stl` | Standing on an end | Steel tube mount, plain half |
 | `button-box-extrusion-mount.stl` | Standing on an end, tongue horizontal | Aluminium extrusion mount (instead of the clamp) |
 
 Print either the two clamp halves or the extrusion mount. Both have the same pivot tongue, so the case fits either.
+The pivot ears are a separate bracket screwed to the case floor, so every part prints without supports.
 
 PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 
@@ -48,7 +50,9 @@ PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 
 ## Assembly
 
-1. **Inserts:** press the four M3 heat-set inserts into the case corner posts with a soldering iron.
+1. **Inserts:** press four M3 heat-set inserts into the case corner posts, and four into the top face of the pivot
+   bracket, with a soldering iron.
+   Then screw the bracket to the underside of the case: four M3 × 8 screws from inside the case, down through the floor.
 2. **Buttons:** fit the push buttons through the lid from underneath; washer and nut on top, inside the rings.
    The square-guarded hole in the top row is push-to-talk.
 3. **Encoders:** fit the two KY-040 modules in the outer holes of the top row; nut on top, knobs on.
@@ -62,7 +66,7 @@ PETG recommended. Use 4+ walls on the clamp parts, which take the load.
    - **Extrusion mount:** fit two M4 T-nuts in a slot of the profile, about 56 mm apart. The rib on the back of
      the mount sits in the slot so the mount can't twist. Bolt it on with the M4 socket heads in the counterbores,
      slide it to the height you want, and tighten. Works on any 40-series profile with an 8 mm slot, on any face.
-8. **Pivot:** the clamp tongue goes between the case's two ears. M4 bolt through all three with a washer
+8. **Pivot:** the mount's tongue goes between the pivot bracket's two ears. M4 bolt through all three with a washer
    each side, set the angle, and tighten the nyloc firmly; friction holds the angle. All bolt holes are Ø4.4–4.5 mm for M4.
    Tilt the far edge up as much as you like; it only tilts about 5° the other way before touching the clamp.
 
