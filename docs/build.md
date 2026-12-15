@@ -9,9 +9,18 @@
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
 | 4 | M3 heat-set inserts | Hole in the case is Ø4.2 × 7.5 mm; check your inserts' recommended hole |
 | 4 | M3 × 8 screws | Lid to case |
-| 4 | M5 × 20 bolts + nylocs | Clamp halves (socket or button head; see note on washers) |
 | 1 | M8 × 35 bolt + 2 washers + nyloc | Panel pivot |
 | — | Hookup wire, USB-C cable | |
+
+Plus, for **one** of the two mounts:
+
+| Mount | Qty | Part |
+|---|---|---|
+| Steel tube clamp (40 × 40 box section) | 4 | M5 × 20 bolts + nylocs (socket or button head; see note on washers) |
+| Aluminium extrusion (40-series, 8 mm slot) | 2 | M8 × 16 socket head bolts + 2 M8 T-nuts for 8 mm slot (drop-in or roll-in) |
+
+With the extrusion mount, check the bolt length against your T-nuts: the bolt passes through about
+6.5 mm of plate under the head, and must not bottom out in the profile's slot.
 
 ## Printed parts
 
@@ -22,8 +31,11 @@ All in [`cad/`](../cad). The STLs are exported in their assembled positions; use
 |---|---|---|
 | `button-box-case.stl` | Rim down, pivot ears up | No supports. Holds the Pro Micro cradle |
 | `button-box-lid.stl` | Flat, rings up | No supports |
-| `button-box-clamp-front.stl` | Standing on an end, tube axis vertical | Has the pivot tongue |
-| `button-box-clamp-back.stl` | Standing on an end | |
+| `button-box-clamp-front.stl` | Standing on an end, tube axis vertical | Steel tube mount, half with the pivot tongue |
+| `button-box-clamp-back.stl` | Standing on an end | Steel tube mount, plain half |
+| `button-box-extrusion-mount.stl` | Standing on an end, tongue horizontal | Aluminium extrusion mount (instead of the clamp) |
+
+Print either the two clamp halves or the extrusion mount. Both have the same pivot tongue, so the case fits either.
 
 PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 
@@ -44,8 +56,13 @@ PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 5. **Pro Micro:** slide it into the cradle on the case floor, USB-C socket flush with the inside of the wall
    opening. A dab of hot glue or foam tape on the support strip stops it lifting.
 6. **Close:** lid onto the case with four M3 × 8 screws.
-7. **Clamp:** put the two halves around the upright (any face, any height) and tighten the four M5 bolts evenly.
-   A full 10 mm washer touches the small chamfer at the flange root, so use a smaller washer or put the nut on that side.
+7. **Mount**, one of:
+   - **Steel tube clamp:** put the two halves around the 40 × 40 upright (any face, any height) and tighten the
+     four M5 bolts evenly. A full 10 mm washer touches the small chamfer at the flange root, so use a smaller
+     washer or put the nut on that side.
+   - **Extrusion mount:** fit two M8 T-nuts in a slot of the profile, about 56 mm apart. The rib on the back of
+     the mount sits in the slot so the mount can't twist. Bolt it on with the M8 socket heads in the counterbores,
+     slide it to the height you want, and tighten. Works on any 40-series profile with an 8 mm slot, on any face.
 8. **Pivot:** the clamp tongue goes between the case's two ears. M8 bolt through all three with a washer
    each side, set the angle, and tighten the nyloc firmly; friction holds the angle.
    Tilt the far edge up as much as you like; it only tilts about 5° the other way before touching the clamp.
