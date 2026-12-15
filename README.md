@@ -28,7 +28,7 @@ the headset off.
 | 1 | Pro Micro (ATmega32U4), USB-C, 37 × 18 mm |
 | 10 | 7 mm momentary push buttons (M7 thread, 6 mm cap) |
 | 2 | KY-040 rotary encoder modules with 15 mm knobs |
-| 8 | M3 heat-set inserts + 8 M3 × 8 screws (lid, and pivot bracket to case) |
+| 8 | M3 heat-set inserts + 8 M3 screws, 8–12 mm (lid, and pivot bracket to case) |
 | 1 | M4 × 35 bolt, 2 washers, nyloc (pivot) |
 | | **Mount, one of:** |
 | 4 | M4 × 25 bolts + washers + nylocs, for the steel tube clamp |

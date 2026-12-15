@@ -7,8 +7,8 @@
 | 1 | Pro Micro, ATmega32U4, USB-C | 37 × 18 mm board. A micro-USB board fits too, but its socket sits lower |
 | 10 | 7 mm momentary push buttons | 6 mm caps, M7 threaded body, nut and washer |
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
-| 8 | M3 heat-set inserts | 4 in the case corners (Ø4.2 × 7.5 mm holes), 4 in the pivot bracket (Ø4.2 × 6.5 mm). Check your inserts' recommended hole |
-| 8 | M3 × 8 screws | 4 for the lid, 4 through the case floor into the pivot bracket. Not longer than 8 mm, or they bottom out in the bracket |
+| 8 | M3 heat-set inserts | 4 in the case corners (Ø4.2 × 7.5 mm holes), 4 in the pivot bracket (Ø4.2 mm through holes). Check your inserts' recommended hole |
+| 8 | M3 screws | 4 × M3 × 8 for the lid; 4 × M3 × 8 or longer through the case floor into the pivot bracket (the insert holes go right through, so a long screw just pokes out underneath; up to M3 × 12 stays flush) |
 | 1 | M4 × 35 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip; M4 × 30 just reaches) |
 | — | Hookup wire, USB-C cable | |
 
@@ -52,7 +52,7 @@ PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 
 1. **Inserts:** press four M3 heat-set inserts into the case corner posts, and four into the top face of the pivot
    bracket, with a soldering iron.
-   Then screw the bracket to the underside of the case: four M3 × 8 screws from inside the case, down through the floor.
+   Then screw the bracket to the underside of the case: four M3 screws from inside the case, down through the floor.
 2. **Buttons:** fit the push buttons through the lid from underneath; washer and nut on top, inside the rings.
    The square-guarded hole in the top row is push-to-talk.
 3. **Encoders:** fit the two KY-040 modules in the outer holes of the top row; nut on top, knobs on.
