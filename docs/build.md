@@ -7,7 +7,7 @@
 | 1 | Pro Micro, ATmega32U4, USB-C | 37 × 18 mm board. A micro-USB board fits too, but its socket sits lower |
 | 10 | 7 mm momentary push buttons | 6 mm caps, M7 threaded body, nut and washer |
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
-| 12 | M3 heat-set inserts | 4 in the case corners, 4 in the pivot bracket, 4 in the mount (clamp front or extrusion mount) for the tongue. All holes Ø4.2 mm; check your inserts' recommended hole |
+| 12 | M3 heat-set inserts | 4 in the case corners, 4 in the pivot bracket, 4 in the mount (clamp front or extrusion mount) for the tongue. Sized for M3 inserts 4 mm across × up to 6 mm long: holes are Ø3.8 mm, at least 7 mm deep. For fatter inserts, change the insert hole diameters in `button-box.sc` |
 | 12 | M3 screws | 4 × M3 × 8 for the lid. 4 × M3 × 8 or longer through the case floor into the pivot bracket (its insert holes go right through, so a long screw just pokes out underneath). 4 × M3 × 10–12 through the tongue plate into the mount (6 mm plate, 7 mm deep insert holes) |
 | 1 | M4 × 35 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip; M4 × 30 just reaches) |
 | — | Hookup wire, USB-C cable | |
