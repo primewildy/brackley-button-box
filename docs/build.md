@@ -8,7 +8,7 @@
 | 10 | 7 mm momentary push buttons | 6 mm caps, M7 threaded body, nut and washer |
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
 | 8 | M3 heat-set inserts | 4 in the case corners (Ø4.2 × 7.5 mm holes), 4 in the pivot bracket (Ø4.2 mm through holes). Check your inserts' recommended hole |
-| 8 | M3 screws | 4 × M3 × 8 for the lid; 4 × M3 × 8 or longer through the case floor into the pivot bracket (the insert holes go right through, so a long screw just pokes out underneath; up to M3 × 12 stays flush) |
+| 8 | M3 screws | 4 × M3 × 8 for the lid; 4 × M3 × 8 or longer through the case floor into the pivot bracket (the insert holes go right through, floor plus bracket is 11 mm, so M3 × 10 ends inside and anything longer just pokes out underneath, which is fine) |
 | 1 | M4 × 35 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip; M4 × 30 just reaches) |
 | — | Hookup wire, USB-C cable | |
 
