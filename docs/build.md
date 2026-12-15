@@ -9,15 +9,15 @@
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
 | 4 | M3 heat-set inserts | Hole in the case is Ø4.2 × 7.5 mm; check your inserts' recommended hole |
 | 4 | M3 × 8 screws | Lid to case |
-| 1 | M8 × 35 bolt + 2 washers + nyloc | Panel pivot |
+| 1 | M8 × 40 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip) |
 | — | Hookup wire, USB-C cable | |
 
 Plus, for **one** of the two mounts:
 
 | Mount | Qty | Part |
 |---|---|---|
-| Steel tube clamp (40 × 40 box section) | 4 | M5 × 20 bolts + nylocs (socket or button head; see note on washers) |
-| Aluminium extrusion (40-series, 8 mm slot) | 2 | M8 × 16 socket head bolts + 2 M8 T-nuts for 8 mm slot (drop-in or roll-in) |
+| Steel tube clamp (40 × 40 box section) | 4 | M5 × 25 bolts + nylocs (socket or button head; see note on washers). M5 × 20 just reaches |
+| Aluminium extrusion (40-series, 8 mm slot) | 2 | M8 × 16 socket head bolts + 2 M8 T-nuts for 8 mm slot (drop-in or roll-in). Not longer: M8 × 20 can bottom out |
 
 With the extrusion mount, check the bolt length against your T-nuts: the bolt passes through about
 6.5 mm of plate under the head, and must not bottom out in the profile's slot.

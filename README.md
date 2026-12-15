@@ -29,9 +29,9 @@ the headset off.
 | 10 | 7 mm momentary push buttons (M7 thread, 6 mm cap) |
 | 2 | KY-040 rotary encoder modules with 15 mm knobs |
 | 4 | M3 heat-set inserts + 4 M3 × 8 screws (lid) |
-| 1 | M8 × 35 bolt, 2 washers, nyloc (pivot) |
+| 1 | M8 × 40 bolt, 2 washers, nyloc (pivot) |
 | | **Mount, one of:** |
-| 4 | M5 × 20 bolts + nylocs, for the steel tube clamp |
+| 4 | M5 × 25 bolts + nylocs, for the steel tube clamp |
 | 2 | M8 × 16 socket head bolts + M8 T-nuts (8 mm slot), for the extrusion mount |
 | | Hookup wire, USB-C cable |
 
