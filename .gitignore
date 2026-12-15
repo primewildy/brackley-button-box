@@ -2,3 +2,5 @@ voice/.session_id
 __pycache__/
 *.pyc
 .build/
+*.bak
+.~*.lock
