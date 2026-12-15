@@ -9,18 +9,18 @@
 | 2 | KY-040 rotary encoder modules | Includes push switch and pull-up resistors; 15 mm knobs |
 | 4 | M3 heat-set inserts | Hole in the case is Ø4.2 × 7.5 mm; check your inserts' recommended hole |
 | 4 | M3 × 8 screws | Lid to case |
-| 1 | M8 × 40 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip) |
+| 1 | M4 × 35 bolt + 2 washers + nyloc | Panel pivot (24.4 mm grip; M4 × 30 just reaches) |
 | — | Hookup wire, USB-C cable | |
 
 Plus, for **one** of the two mounts:
 
 | Mount | Qty | Part |
 |---|---|---|
-| Steel tube clamp (40 × 40 box section) | 4 | M5 × 25 bolts + nylocs (socket or button head; see note on washers). M5 × 20 just reaches |
-| Aluminium extrusion (40-series, 8 mm slot) | 2 | M8 × 16 socket head bolts + 2 M8 T-nuts for 8 mm slot (drop-in or roll-in). Not longer: M8 × 20 can bottom out |
+| Steel tube clamp (40 × 40 box section) | 4 | M4 × 25 bolts + washers + nylocs. M4 × 20 just reaches |
+| Aluminium extrusion (40-series, 8 mm slot) | 2 | M4 × 16 socket head bolts + 2 M4 T-nuts for 8 mm slot (drop-in or roll-in). Not longer: M4 × 20 can bottom out |
 
-With the extrusion mount, check the bolt length against your T-nuts: the bolt passes through about
-6.5 mm of plate under the head, and must not bottom out in the profile's slot.
+With the extrusion mount, check the bolt length against your T-nuts: the bolt passes through 5.5 mm
+of plate under the head, and must not bottom out in the profile's slot.
 
 ## Printed parts
 
@@ -58,13 +58,12 @@ PETG recommended. Use 4+ walls on the clamp parts, which take the load.
 6. **Close:** lid onto the case with four M3 × 8 screws.
 7. **Mount**, one of:
    - **Steel tube clamp:** put the two halves around the 40 × 40 upright (any face, any height) and tighten the
-     four M5 bolts evenly. A full 10 mm washer touches the small chamfer at the flange root, so use a smaller
-     washer or put the nut on that side.
-   - **Extrusion mount:** fit two M8 T-nuts in a slot of the profile, about 56 mm apart. The rib on the back of
-     the mount sits in the slot so the mount can't twist. Bolt it on with the M8 socket heads in the counterbores,
+     four M4 bolts evenly.
+   - **Extrusion mount:** fit two M4 T-nuts in a slot of the profile, about 56 mm apart. The rib on the back of
+     the mount sits in the slot so the mount can't twist. Bolt it on with the M4 socket heads in the counterbores,
      slide it to the height you want, and tighten. Works on any 40-series profile with an 8 mm slot, on any face.
-8. **Pivot:** the clamp tongue goes between the case's two ears. M8 bolt through all three with a washer
-   each side, set the angle, and tighten the nyloc firmly; friction holds the angle.
+8. **Pivot:** the clamp tongue goes between the case's two ears. M4 bolt through all three with a washer
+   each side, set the angle, and tighten the nyloc firmly; friction holds the angle. All bolt holes are Ø4.4–4.5 mm for M4.
    Tilt the far edge up as much as you like; it only tilts about 5° the other way before touching the clamp.
 
 ## Wiring

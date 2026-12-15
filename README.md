@@ -7,7 +7,7 @@ the headset off.
 - 3×3 grid of buttons, spaced 25 mm apart with raised finger rings, so you can find them blind
 - A square-guarded push-to-talk button and two rotary encoders across the top
 - Mounts on 40-series aluminium extrusion, or clamps to 40×40 mm steel box section,
-  with an M8 pivot to set the panel angle
+  with an M4 pivot to set the panel angle
 - Pro Micro running QMK: buttons send F13–F24, so they never clash with game bindings
 - Voice: hold PTT, speak, and a local Whisper model transcribes it, Claude Code makes the
   change, and the reply is read back to you in the headset
@@ -29,10 +29,10 @@ the headset off.
 | 10 | 7 mm momentary push buttons (M7 thread, 6 mm cap) |
 | 2 | KY-040 rotary encoder modules with 15 mm knobs |
 | 4 | M3 heat-set inserts + 4 M3 × 8 screws (lid) |
-| 1 | M8 × 40 bolt, 2 washers, nyloc (pivot) |
+| 1 | M4 × 35 bolt, 2 washers, nyloc (pivot) |
 | | **Mount, one of:** |
-| 4 | M5 × 25 bolts + nylocs, for the steel tube clamp |
-| 2 | M8 × 16 socket head bolts + M8 T-nuts (8 mm slot), for the extrusion mount |
+| 4 | M4 × 25 bolts + washers + nylocs, for the steel tube clamp |
+| 2 | M4 × 16 socket head bolts + M4 T-nuts (8 mm slot), for the extrusion mount |
 | | Hookup wire, USB-C cable |
 
 Printed parts: case, lid, and either the two clamp halves or the extrusion mount (PETG recommended).
