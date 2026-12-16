@@ -1,4 +1,4 @@
-# Sim Button Box
+# Brackley Button Box
 
 A 3D-printed button box for sim racing in VR, with a push-to-talk button that talks to
 [Claude Code](https://code.claude.com) so you can change settings by voice without taking
