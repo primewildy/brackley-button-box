@@ -55,6 +55,9 @@ Details in the [build guide](docs/build.md).
 | Left encoder turn | Volume down / up |
 | Right encoder turn | Ctrl+F13 / Ctrl+F14 |
 
+Prefer push-to-talk at the bottom? Mount the box upside down and use the
+[flipped firmware](docs/firmware.md#mounting-it-upside-down).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

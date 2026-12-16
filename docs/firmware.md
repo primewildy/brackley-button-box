@@ -24,6 +24,13 @@ The Pro Micro uses the Caterina bootloader.
 **Entering the bootloader:** the first time, short RST to GND twice quickly. The bootloader stays open
 for about 8 seconds. After that, hold PTT while plugging in.
 
+## Mounting it upside down
+
+If you prefer push-to-talk at the bottom, mount the box rotated 180° and flash
+[`firmware/sim_buttonbox_flipped.hex`](../firmware/sim_buttonbox_flipped.hex) instead (the `flipped` keymap).
+The keys then read the same from the driver's side: F13 top left to F21 bottom right, volume on the left encoder.
+The wiring doesn't change.
+
 ## Building from source
 
 1. Set up QMK once: `python3 -m pip install --user qmk && qmk setup`
